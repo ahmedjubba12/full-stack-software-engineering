@@ -1,0 +1,13 @@
+{
+  "name": "full-stack-software-engineering",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly cohort assignment for the full-stack software engineering course",
+  "scripts": {
+    "start:cohort": "tsx cohort/ahmedjubba22.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
