@@ -1,3 +1,4 @@
+
 # Full Stack Software Engineering — Cohort
 
 This repository contains my Week 0 cohort introduction.
@@ -8,9 +9,9 @@ Install Node.js, then run:
 
 ```bash
 npm install
-npx tsx cohort/ahmedjubba22.ts
+npx tsx cohort/ahmedjubba12.ts
 ```
 
 ## Cohort file
 
-`cohort/ahmedjubba22.ts` defines the `CohortMember` interface, creates my cohort member object, implements `introduce()`, and prints the introduction.
+`cohort/ahmedjubba12.ts` defines the `CohortMember` interface, creates my cohort member object, implements the `introduce()` function, and prints the introduction.
