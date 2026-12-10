@@ -1,11 +1,17 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
+    "target": "ES2022",
     "module": "NodeNext",
     "moduleResolution": "NodeNext",
     "strict": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "esModuleInterop": true,
     "skipLibCheck": true,
-    "noEmit": true
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "types": ["node"]
   },
-  "include": ["cohort/**/*.ts"]
+  "include": ["src/**/*.ts", "test/**/*.ts", "cohort/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
 }
