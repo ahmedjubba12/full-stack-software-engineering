@@ -2,6 +2,7 @@ import {
   Body,
   Controller,
   Get,
+  Inject,
   Param,
   Post,
   Query,
@@ -12,7 +13,12 @@ import { Community } from "./community.type";
 
 @Controller("communities")
 export class CommunitiesController {
-  constructor(private readonly communitiesService: CommunitiesService) {}
+  // Explicit injection also works with lightweight TypeScript runtimes such as tsx,
+  // which do not emit TypeScript's design:paramtypes metadata.
+  constructor(
+    @Inject(CommunitiesService)
+    private readonly communitiesService: CommunitiesService,
+  ) {}
 
   @Get()
   findAll(@Query("search") search?: string): Community[] {
